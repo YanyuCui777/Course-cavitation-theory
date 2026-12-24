@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OpenFOAM / CFD 临时与结果文件
+*.foamData
+*.vtk
+*.vtu
+*.pvtu
+*.ensight
+postProcessing/
+constant/polyMesh/
+
+# MATLAB / Julia
+*.asv
+*.mex*
+*.jl.*.cov
+
+# Office 临时文件
+~$*
+*.tmp
+*.bak
+
+# 系统
+.DS_Store
+Thumbs.db
